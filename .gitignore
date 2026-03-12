@@ -3,3 +3,5 @@ dist/
 tmp/
 *.tsbuildinfo
 .claude/settings.local.json
+Claude Code Win starten.bat
+CLAUDE.md

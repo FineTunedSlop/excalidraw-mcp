@@ -1,5 +1,7 @@
 import type { ElementParams, UpdateElementParams, ConnectParams } from "./types.js";
 
+export type DistributiveOmit<T, K extends keyof any> = T extends any ? Omit<T, K> : never;
+
 // Registration message (sent after connect)
 export interface RegisterMessage {
   type: "register";
@@ -60,7 +62,7 @@ export interface ExportPngMessage {
 export interface BatchMessage {
   type: "batch";
   requestId: string;
-  commands: Omit<CommandMessage, "requestId">[];
+  commands: DistributiveOmit<CommandMessage, "requestId">[];
 }
 
 export type CommandMessage =

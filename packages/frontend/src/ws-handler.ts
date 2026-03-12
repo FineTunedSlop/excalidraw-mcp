@@ -2,6 +2,7 @@ import { exportToBlob } from "@excalidraw/excalidraw";
 import type { ExcalidrawImperativeAPI } from "@excalidraw/excalidraw/types";
 import type {
   CommandMessage,
+  DistributiveOmit,
   SimplifiedElement,
   SceneSummary,
   ElementParams,
@@ -373,7 +374,7 @@ function getSummary(api: ExcalidrawImperativeAPI): SceneSummary {
   };
 }
 
-async function handleCommand(api: ExcalidrawImperativeAPI, msg: Omit<CommandMessage, "requestId"> & { requestId?: string }): Promise<unknown> {
+async function handleCommand(api: ExcalidrawImperativeAPI, msg: DistributiveOmit<CommandMessage, "requestId"> & { requestId?: string }): Promise<unknown> {
   switch (msg.type) {
     case "get_elements": {
       const elements = api.getSceneElements().filter((e: any) => !e.isDeleted);

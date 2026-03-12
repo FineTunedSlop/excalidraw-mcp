@@ -4,9 +4,8 @@
   "private": true,
   "license": "MIT",
   "author": "Markus",
-  "repository": {
-    "type": "git",
-    "url": "https://github.com/YOUR_USERNAME/excalidraw-mcp.git"
+  "engines": {
+    "node": ">=20.0.0"
   },
   "workspaces": [
     "packages/shared",

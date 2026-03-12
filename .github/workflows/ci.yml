@@ -15,10 +15,16 @@ jobs:
 
       - uses: actions/setup-node@v4
         with:
-          node-version: 20
+          node-version-file: .nvmrc
           cache: npm
 
       - run: npm install
+
+      - name: Typecheck
+        run: |
+          npm run typecheck -w packages/shared
+          npm run typecheck -w packages/frontend
+          npm run typecheck -w packages/mcp-server
 
       - name: Unit tests
         run: npm test -w packages/frontend
