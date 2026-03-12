@@ -1,0 +1,16 @@
+{
+  "name": "excalidraw-mcp",
+  "description": "MCP server that lets AI assistants collaborate on a live Excalidraw canvas",
+  "private": true,
+  "license": "MIT",
+  "author": "Markus",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/YOUR_USERNAME/excalidraw-mcp.git"
+  },
+  "workspaces": [
+    "packages/shared",
+    "packages/frontend",
+    "packages/mcp-server"
+  ]
+}

@@ -1,0 +1,9 @@
+{
+  "mcpServers": {
+    "excalidraw": {
+      "type": "stdio",
+      "command": "cmd",
+      "args": ["/c", "npx", "tsx", "packages/mcp-server/src/index.ts"]
+    }
+  }
+}
